@@ -1,9 +1,9 @@
 Welcome to the aboutme wiki!
 
 `DNS`
- `A  @ 192.0.2.1  Proxied Auto`
- `CNAME www ghs.googlehosted.com Proxied Auto`
- `CNAME firme a-digital-zira.github.io Proxied Auto`
+  `A  @ 192.0.2.1  Proxied Auto`
+  `CNAME www ghs.googlehosted.com Proxied Auto`
+  `CNAME firme a-digital-zira.github.io Proxied Auto`
 
  `SSL/TLS`
  `EDGE `
